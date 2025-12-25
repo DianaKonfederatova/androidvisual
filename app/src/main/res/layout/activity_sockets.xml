@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Статус: Ожидание"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"
+            android:gravity="center"
+            android:padding="10dp"
+            />
+
+        <Button
+            android:id="@+id/btnSend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ОТПРАВИТЬ НА КОМП"
+            android:textSize="16sp"
+            android:layout_marginBottom="5dp"
+            android:padding="10dp"/>
+
+        <Button
+            android:id="@+id/btnStartRecording"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="НАЧАТЬ ЗАПИСЬ"
+            android:textSize="16sp"
+            android:layout_marginBottom="5dp"
+            android:padding="10dp"
+
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnStopRecording"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ОСТАНОВИТЬ ЗАПИСЬ"
+            android:textSize="16sp"
+            android:layout_marginBottom="5dp"
+            android:padding="10dp"
+            android:background="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:enabled="false"/>
+
+        <Button
+            android:id="@+id/btnUpdateFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ОБНОВИТЬ ФАЙЛ"
+            android:textSize="16sp"
+            android:layout_marginBottom="15dp"
+            android:padding="10dp"/>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Данные Location:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="5dp"/>
+
+        <TextView
+            android:id="@+id/tvLatitude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Широта: 0.0"
+            android:textSize="14sp"
+            android:layout_marginBottom="2dp"/>
+
+        <TextView
+            android:id="@+id/tvLongitude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Долгота: 0.0"
+            android:textSize="14sp"
+            android:layout_marginBottom="2dp"/>
+
+        <TextView
+            android:id="@+id/tvAltitude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Высота: 0.0"
+            android:textSize="14sp"
+            android:layout_marginBottom="2dp"/>
+
+        <TextView
+            android:id="@+id/tvTimestamp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Время: --:--:--"
+            android:textSize="14sp"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Данные CellInfoLte:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="5dp"/>
+
+        <TextView
+            android:id="@+id/tvMCC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MCC: 0"
+            android:textSize="14sp"
+            android:layout_marginBottom="2dp"/>
+
+        <TextView
+            android:id="@+id/tvMNC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MNC: 0"
+            android:textSize="14sp"
+            android:layout_marginBottom="2dp"/>
+
+        <TextView
+            android:id="@+id/tvPCI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PCI: 0"
+            android:textSize="14sp"
+            android:layout_marginBottom="2dp"/>
+
+        <TextView
+            android:id="@+id/tvTAC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TAC: 0"
+            android:textSize="14sp"
+            android:layout_marginBottom="2dp"/>
+
+        <TextView
+            android:id="@+id/tvRSRP"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RSRP: 0"
+            android:textSize="14sp"
+            android:layout_marginBottom="2dp"/>
+
+        <TextView
+            android:id="@+id/tvRSRQ"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RSRQ: 0"
+            android:textSize="14sp"
+            android:layout_marginBottom="15dp"/>
+
+
+        <TextView
+            android:id="@+id/tvFileContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Содержимое файла будет здесь"
+            android:textSize="14sp"
+            android:padding="10dp"
+            android:background="#e8f5e8"
+            android:maxLines="10"/>
+
+    </LinearLayout>
+</ScrollView>

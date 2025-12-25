@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lab1</string>
+    <string name="calculator_title">Калькулятор</string>
+    <string name="music_player_title">MP3 Плеер</string>
+    <string name="title_activity_main_activityrererer">MainActivityrererer</string>
+    <string name="gps_title">GPS Location</string>
+</resources>
